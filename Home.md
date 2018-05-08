@@ -1,9 +1,9 @@
 **Intro**
-*[[Home]]
-*[[Warning Avoiding System]]
+[[Home]]
+[[Warning Avoiding System]]
 
 **Hardware**
-*[[Ultrasonic]]
-*[[LCD]]
+[[Ultrasonic]]
+[[LCD]]
 
 **Code**
