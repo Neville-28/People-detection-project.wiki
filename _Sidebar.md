@@ -1,12 +1,13 @@
 **Intro**
-*[[Home]]
 
-*[[People detection system]]
+* [[Home]]
+
+* [[People detection system]]
 
 **Hardware**
 
-*[[Ultrasonic]]
+* [[Ultrasonic]]
 
-*[[LCD]]
+* [[LCD]]
 
 **Code**
