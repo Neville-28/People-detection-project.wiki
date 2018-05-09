@@ -13,3 +13,9 @@
 **Code**
 
 * [[pulseIn]]
+
+**Final Product**
+
+* [[Circuit]]
+
+*[[Debug problems]]
