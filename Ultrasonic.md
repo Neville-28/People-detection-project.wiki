@@ -11,6 +11,7 @@ The Ground pin of the module needs to be connected to the Ground on the Arduino 
 The VCC pins of the module needs to be connected to the 5 volts pins on the Arduino Board
 
 The trig and echo pins to any Digital I/O pin on the Arduino Board.
+![Circuit](https://github.com/Neville-28/People-detection-project/blob/master/Circuit.png)
 
 Set the Trig pin on a High State for 10 µs.That will send out an 8 cycle sonic burst which will travel at the speed sound and it will be received in the Echo pin. The Echo pin will output the time in microseconds the sound wave traveled.
 
