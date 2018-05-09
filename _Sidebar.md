@@ -1,6 +1,6 @@
 **Intro**
 *[[Home]]
-*[[Warning Avoiding System]]
+*[[People detection system]]
 
 **Hardware**
 *[[Ultrasonic]]
