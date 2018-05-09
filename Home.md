@@ -9,7 +9,7 @@ However, sometime my parents will come to my room check what I am doing. Sometim
 
 After that, they blamed me.
 
-So, I want to have this product to help the boys like me not to be blamed by their parents. (Kidding) 
+So, I want to have this product to help the boys like me not to be blamed by their parents. (Kidding and smile) 
 
 Reading comic books after finishing the homework. 
 
