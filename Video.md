@@ -1,1 +1,1 @@
-For the Video, click [https://github.com/Neville-28/People-detection-project/blob/master/Demo.mp4](here) for how it actually looks like.
+For the Video, click [here](https://github.com/Neville-28/People-detection-project/blob/master/Demo.mp4) for how it actually looks like.
