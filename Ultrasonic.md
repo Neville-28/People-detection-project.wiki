@@ -14,4 +14,9 @@ The trig and echo pins to any Digital I/O pin on the Arduino Board.
 
 Set the Trig pin on a High State for 10 µs.That will send out an 8 cycle sonic burst which will travel at the speed sound and it will be received in the Echo pin. The Echo pin will output the time in microseconds the sound wave traveled.
 
-
+``` digitalWrite(trigPin, HIGH) // set the trigPin on HIGH state for 10 micro seconds
+  
+   delayMicroseconds(10)
+  
+   digitalWrite(trigPin,LOW)
+```
