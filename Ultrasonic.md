@@ -38,3 +38,10 @@ distance=duration*0.034/2;
 
 we can know the distance in CM.
 
+## How I use
+I measure the distance by the Ultrasonic sensor. 
+
+Different distance will trig different condition in my code.
+
+
+
