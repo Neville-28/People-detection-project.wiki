@@ -48,3 +48,11 @@ There are two lines in the LCD screen, we will begin print message from the firs
 ``
 lcd.setCursor(0,1);
 ``
+
+## How I use
+
+After the distance is measured by the sensor. The LCD will show different message according to the condition.
+
+I set three interval of distance for my first sensor. 
+
+And two interval for my second sensor.
